@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joan Mae G. Gime - Interactive Resume</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.cdnfonts.com/css/rockwell-nova" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="profile-frame cert-item" onclick="event.stopPropagation(); openModal('image/profile.jpg')">
+            <img src="image/profile.jpg" alt="Joan Mae G. Gime" class="profile-pic">
+        </div>
+        <h1>JOAN MAE G. GIME</h1>
+        
+        <div class="contact-header">
+            <span><i class="fa-solid fa-phone"></i> 09764006294</span>
+            <span><i class="fa-solid fa-envelope"></i> gimejoanmaeg@gmail.com</span>
+            <span><i class="fa-solid fa-location-dot"></i> Namo, Bulan, Sorsogon</span>
+        </div>
+    </header>
+
+    <section onclick="toggleSection(this)">
+        <h2>Profile</h2>
+        <div class="content">
+            <p>Detail-oriented Information Technology student with a strong commitment to academic excellence and professional development. Demonstrates adaptability, reliability, and a willingness to continuously enhance technical knowledge and skills.</p>
+        </div>
+    </section>
+
+    <section onclick="toggleSection(this)">
+        <h2>Education</h2>
+        <div class="content">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="item-title">
+                            <span>Bachelor of Science in Information Technology</span>
+                            <span class="date">2022 — 2026</span>
+                        </div>
+                        <div class="sub-text">Sorsogon State University - Bulan Campus</div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="item-title">
+                            <span>General Academic Strand</span>
+                            <span class="date">2020 — 2022</span>
+                        </div>
+                        <div class="sub-text">Danao National High School</div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="item-title">
+                            <span>Junior High School</span>
+                            <span class="date">2016 — 2020</span>
+                        </div>
+                        <div class="sub-text">Danao National High School</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section onclick="toggleSection(this)">
+        <h2>SKILLS</h2>
+        <div class="content">
+            <div class="grid-2">
+                <div>
+                    <h3>TECHNICAL SKILLS</h3>
+                    <ul class="skill-list">
+                        <li>Data encoding and documentation</li>
+                        <li>Office support and administrative tasks</li>
+                        <li>Google Sheets and Microsoft Office</li>
+                        <li>Canva for presentations/visuals</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>SOFT SKILLS</h3>
+                    <ul class="skill-list">
+                        <li>Time management and multitasking</li>
+                        <li>Quick learner and adaptable</li>
+                        <li>Teamwork and Collaboration</li>
+                        <li>Effective communication</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section onclick="toggleSection(this)">
+        <h2>PRE-PROFESSIONAL EXPERIENCE</h2>
+        <div class="content">
+            <div class="experience-entry">
+                <div class="experience-title">Department of Information and Communications Technology</div>
+                <div class="experience-subtitle">Support Staff</div>
+                <hr class="exp-hr">
+                <div class="experience-description">
+                    <p>Delivered administrative and technical assistance to DICT, supporting daily office operations efficiently. Contributed to DICT’s operations through accurate documentation, data management, and task coordination.</p>
+                </div>
+            </div>
+            
+            <div class="experience-entry">
+                <div class="experience-title">Department of Information and Communications Technology</div>
+                <div class="experience-subtitle">Resource Speaker</div>
+                <hr class="exp-hr">
+                <div class="experience-description">
+                    <p>Conducted a discussion on the eGovPH application in Pamurayan Integrated School to promote digital government services, highlighting its importance and explaining how it streamlines public service access.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section onclick="toggleSection(this)">
+        <h2>ACADEMIC PROJECT</h2>
+        <div class="content">
+            <div class="experience-entry">
+                <div class="experience-title">Centralized Church Management System for Jesus Is Lord Church, Sorsogon</div>
+                <div class="experience-subtitle">Technical Writer</div>
+                <hr class="exp-hr">
+                <div class="experience-description">
+                    <p>Responsible for creating, revising, and maintaining the system’s technical documentation and research paper. Effectively communicated the project’s purpose and development process for clarity and understanding.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section onclick="toggleSection(this)">
+        <h2>CERTIFICATES</h2>
+        <div class="content">
+            <div class="cert-grid">
+                <div class="cert-item" onclick="event.stopPropagation(); openModal('image/digital_cert.jpg')">
+                    <div class="img-placeholder"><img src="image/digital_cert.jpg" alt="Cert 1" class="cert-img"></div>
+                    <p><strong>Digital Content, Communicate, and Collaborate Online</strong></p>
+                </div>
+                
+                <div class="cert-item" onclick="event.stopPropagation(); openModal('image/excel_cert.jpg')">
+                    <div class="img-placeholder"><img src="image/excel_cert.jpg" alt="Cert 2" class="cert-img"></div>
+                    <p><strong>Microsoft Excel Fundamentals</strong></p>
+                </div>
+                
+                <div class="cert-item" onclick="event.stopPropagation(); openModal('image/cybersafe_cert.jpg')">
+                    <div class="img-placeholder"><img src="image/cybersafe_cert.jpg" alt="Cert 3" class="cert-img"></div>
+                    <p><strong>Cybersafe Santuaries: Building a Digital Fortress for your Kids</strong></p>
+                </div>
+                
+                <div class="cert-item" onclick="event.stopPropagation(); openModal('image/cybersafe2_cert.jpg')">
+                    <div class="img-placeholder"><img src="image/cybersafe2_cert.jpg" alt="Cert 4" class="cert-img"></div>
+                    <p><strong>Cybersafe Santuaries: Breaking the Screen: Women in the Cyber Workforce</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div id="imageModal" class="modal" onclick="closeModal()">
+    <span class="close-btn">&times;</span>
+    <img class="modal-content" id="bigImg">
+</div>
+
+<script>
+    function toggleSection(element) {
+        element.classList.toggle('active');
+    }
+    function openModal(imgSrc) {
+        const modal = document.getElementById("imageModal");
+        const modalImg = document.getElementById("bigImg");
+        modal.style.display = "flex";
+        modalImg.src = imgSrc;
+    }
+    function closeModal() {
+        document.getElementById("imageModal").style.display = "none";
+    }
+</script>
+
+</body>
+</html>
